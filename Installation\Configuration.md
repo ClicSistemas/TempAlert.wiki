@@ -13,7 +13,7 @@
 ### Sensors Settings
 |Key            |Description                           |
 |---------------|--------------------------------------|
-|SensorList     |A list of senators to be monitored, each name separated by space. |
+|SensorList     |A list of sensors to be monitored, each name separated by space. |
 
 ### Sensor Setting Keys
 |Key            |Description                           |Value Kind                      |
