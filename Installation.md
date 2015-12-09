@@ -26,7 +26,7 @@ Now just set the config.cfg file, see the Configuration Wiki page for more infor
 
 For the monitor to be run periodically, just add a line in contrab:
 
-`5 * * * * /MY_INSTALL_PATH/run.sh > /var/log/TempAlert.log`
+`5 * * * * bash /MY_INSTALL_PATH/run.sh > /var/log/TempAlert.log`
 
 To test simply execute the run.sh file:
 `bash run.sh`
