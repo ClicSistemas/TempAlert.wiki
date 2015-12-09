@@ -18,9 +18,7 @@ Just download and unzip the desired installation folder:
 
 Now we have to set up, first edited the run.sh file and changed the path in the INSTALL_DIR variable to the path where the TempAlert was extracted:
 
-`#!/bin/sh
-
-INSTALL_DIR="MY_TEMPALERT_PATH_HERE"`
+`INSTALL_DIR="MY_TEMPALERT_PATH_HERE"`
 
 Now just set the config.cfg file, see the Configuration Wiki page for more information
 
